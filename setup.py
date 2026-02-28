@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="search-dorks-skill",
+    name="search-intelligence-skill",
     version="1.0.0",
     description="Advanced AI search skill with SearXNG backend, dork generation, and intelligent strategies",
     packages=find_packages(),

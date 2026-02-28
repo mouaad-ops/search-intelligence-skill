@@ -1,5 +1,5 @@
 """
-Data models for the search-dorks-skill.
+Data models for the search-intelligence-skill.
 All structured data flows through these dataclasses.
 """
 

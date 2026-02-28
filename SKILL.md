@@ -47,7 +47,7 @@ search:
 
 **Initialize in code**
 ```python
-from search_dorks_skill import SearchSkill
+from search_intelligence_skill import SearchSkill
 
 # Default — localhost:8888
 skill = SearchSkill()
@@ -74,7 +74,7 @@ else:
 
 **Natural language search (the main interface)**
 ```python
-from search_dorks_skill import SearchSkill
+from search_intelligence_skill import SearchSkill
 
 skill = SearchSkill(searxng_url="http://localhost:8888")
 
@@ -94,7 +94,7 @@ for r in report.top(5):
 
 **Control search depth**
 ```python
-from search_dorks_skill import Depth
+from search_intelligence_skill import Depth
 
 # Quick — 1-2 queries, single step, fast lookup
 report = skill.search("what is CORS", depth="quick")
@@ -520,7 +520,7 @@ for r in report.top(10):
 
 **Basic tool handler**
 ```python
-from search_dorks_skill import SearchSkill
+from search_intelligence_skill import SearchSkill
 
 skill = SearchSkill(searxng_url="http://localhost:8888")
 
@@ -597,7 +597,7 @@ search_tool_schema = {
 **LangChain tool wrapper**
 ```python
 from langchain.tools import Tool
-from search_dorks_skill import SearchSkill
+from search_intelligence_skill import SearchSkill
 
 skill = SearchSkill(searxng_url="http://localhost:8888")
 
@@ -624,7 +624,7 @@ with SearchSkill(searxng_url="http://localhost:8888") as skill:
 
 **IntentParser — analyze queries without searching**
 ```python
-from search_dorks_skill import IntentParser
+from search_intelligence_skill import IntentParser
 
 parser = IntentParser()
 intent = parser.parse("find exposed .env files on example.com")
@@ -641,7 +641,7 @@ print(f"Constraints: {intent.constraints}")         # {}
 
 **DorkGenerator — generate queries without searching**
 ```python
-from search_dorks_skill import DorkGenerator, IntentParser
+from search_intelligence_skill import DorkGenerator, IntentParser
 
 parser = IntentParser()
 gen = DorkGenerator()
@@ -675,7 +675,7 @@ print(f"Bing:   {bing_dork.query}")
 
 **ResultAnalyzer — score and analyze results**
 ```python
-from search_dorks_skill import ResultAnalyzer, IntentParser, SearXNGClient
+from search_intelligence_skill import ResultAnalyzer, IntentParser, SearXNGClient
 
 client = SearXNGClient(base_url="http://localhost:8888")
 parser = IntentParser()
@@ -705,7 +705,7 @@ client.close()
 
 **SearXNGClient — direct API access**
 ```python
-from search_dorks_skill import SearXNGClient
+from search_intelligence_skill import SearXNGClient
 
 client = SearXNGClient(base_url="http://localhost:8888")
 
@@ -749,7 +749,7 @@ client.close()
 
 **Search Depths**
 ```python
-from search_dorks_skill import Depth
+from search_intelligence_skill import Depth
 
 Depth.QUICK        # 1-2 queries, single step, fast lookups
 Depth.STANDARD     # 3-6 queries, multi-engine, general searching
@@ -759,7 +759,7 @@ Depth.EXHAUSTIVE   # 12+ queries, full sweep, complete investigations
 
 **Intent Categories (auto-detected)**
 ```python
-from search_dorks_skill import IntentCategory
+from search_intelligence_skill import IntentCategory
 
 IntentCategory.GENERAL    # General web search
 IntentCategory.SECURITY   # Vulnerabilities, exposed files, pentesting
@@ -899,7 +899,7 @@ issues_bugs   — GitHub issues, StackOverflow errors
 
 **Cross-engine dork translation**
 ```python
-from search_dorks_skill import DorkGenerator
+from search_intelligence_skill import DorkGenerator
 
 gen = DorkGenerator()
 
@@ -970,7 +970,7 @@ skill_fast = SearchSkill(
 
 **Entity extraction capabilities**
 ```python
-from search_dorks_skill import IntentParser
+from search_intelligence_skill import IntentParser
 
 parser = IntentParser()
 
@@ -1021,7 +1021,7 @@ intent = parser.parse('CVE-2024-3094 on example.com "John Doe"')
 
 **Time range detection**
 ```python
-from search_dorks_skill import IntentParser
+from search_intelligence_skill import IntentParser
 
 parser = IntentParser()
 
@@ -1035,7 +1035,7 @@ parser.parse("history of computing").time_range        # "" (no time constraint)
 
 **Constraint extraction**
 ```python
-from search_dorks_skill import IntentParser
+from search_intelligence_skill import IntentParser
 
 parser = IntentParser()
 
@@ -1058,7 +1058,7 @@ intent = parser.parse("web frameworks except Django without Flask")
 
 **Pagination**
 ```python
-from search_dorks_skill import SearXNGClient
+from search_intelligence_skill import SearXNGClient
 
 client = SearXNGClient(base_url="http://localhost:8888")
 

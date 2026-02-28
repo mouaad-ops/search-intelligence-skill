@@ -1,9 +1,9 @@
 """
-Example usage of search-dorks-skill.
+Example usage of search-intelligence-skill.
 Demonstrates all major features with real-world scenarios.
 """
 
-from search_dorks_skill import SearchSkill, Depth
+from search_intelligence_skill import SearchSkill, Depth
 
 
 def main():

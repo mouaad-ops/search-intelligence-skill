@@ -1,5 +1,5 @@
 """
-search-dorks-skill: Advanced AI-powered search skill using SearXNG.
+search-intelligence-skill: Advanced AI-powered search skill using SearXNG.
 """
 
 from .skill import SearchSkill

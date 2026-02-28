@@ -1,4 +1,4 @@
-# 🔍 search-dorks-skill
+# 🔍 search-intelligence-skill
 
 Advanced AI-powered search skill using SearXNG as the universal search backend.
 
@@ -27,7 +27,7 @@ pip install -e .
 ```
 
 ```python
-from search_dorks_skill import SearchSkill
+from search_intelligence_skill import SearchSkill
 
 skill = SearchSkill(searxng_url="http://localhost:8888")
 
@@ -66,7 +66,7 @@ The skill automatically detects:
 
 ```python
 # In your agent's tool/skill handler:
-from search_dorks_skill import SearchSkill
+from search_intelligence_skill import SearchSkill
 
 skill = SearchSkill(searxng_url="http://your-searxng:8888")
 
